@@ -15,7 +15,7 @@
 Engineering is best learned by doing. Arova brings students from every discipline into one room in Turku, puts a real problem on the whiteboard and gives them a weekend to make it work.
 
 > [!NOTE]
-> **The next Arova** · 5–8 February 2027 · Turku University of Applied Sciences
+> **The next Arova** · 2027 · Turku University of Applied Sciences
 > <br>
 > <a href="https://luma.com/user/arova">Save your spot on Luma →</a>
 
