@@ -41,7 +41,7 @@ Engineering is best learned by doing. Arova brings students from every disciplin
   <tr>
     <td><b>Talk to us</b></td>
     <td>
-      <a href="mailto:officialarova@outlook.com">officialarova@outlook.com</a>
+      <a href="mailto:info@arova.fi">info@arova.fi</a>
     </td>
   </tr>
 </table>
